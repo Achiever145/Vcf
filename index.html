@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACHIEVER'S VCF</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, sans-serif; background: #f4f7f6; display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+        
+        /* Top Branding Bar */
+        .header { width: 100%; background: #ffffff; padding: 15px 20px; display: flex; justify-content: flex-end; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); position: fixed; top: 0; left: 0; z-index: 500; }
+        .header-text { font-weight: bold; font-size: 14px; color: #007bff; letter-spacing: 1px; }
+
+        /* Form Container */
+        .main-container { width: 100%; max-width: 500px; margin-top: 70px; padding: 10px; }
+        iframe { width: 100%; height: 85vh; border: none; border-radius: 15px; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+
+        /* Force Join Overlay */
+        #overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.96); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 20px; }
+        .popup { background: white; padding: 30px 20px; border-radius: 20px; text-align: center; width: 100%; max-width: 360px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+        .popup h2 { font-size: 22px; margin-bottom: 10px; color: #1c1e21; }
+        .popup p { font-size: 14px; color: #606770; margin-bottom: 20px; line-height: 1.4; }
+        
+        /* Social Buttons */
+        .join-btn { display: block; padding: 14px; margin: 10px 0; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 14px; color: white; transition: transform 0.2s; }
+        .join-btn:active { transform: scale(0.98); }
+        .wa { background: #25D366; } /* WhatsApp Green */
+        .tg { background: #0088cc; } /* Telegram Blue */
+        
+        /* Unlock Button */
+        .close-btn { margin-top: 15px; background: #1c1e21; color: white; border: none; padding: 14px; border-radius: 12px; width: 100%; font-weight: bold; font-size: 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-text">ACHIEVER'S VCF</div>
+    </div>
+
+    <div id="overlay">
+        <div class="popup">
+            <h2>Join Our Channels</h2>
+            <p>Please join our official channels to unlock the contact submission form.</p>
+            
+            <a href="https://whatsapp.com/channel/0029VbCABwaKwqSKMfMGCD0D" target="_blank" class="join-btn wa">WhatsApp Channel 1</a>
+            <a href="https://whatsapp.com/channel/0029VbC54GG5q08j4B93qU1K" target="_blank" class="join-btn wa">WhatsApp Channel 2</a>
+            <a href="https://t.me/achiever_hub" target="_blank" class="join-btn tg">Telegram Hub</a>
+            <a href="https://t.me/achiever_alpha" target="_blank" class="join-btn tg">Telegram Alpha</a>
+            <a href="https://t.me/house_of_update1" target="_blank" class="join-btn tg">House of Update</a>
+
+            <button class="close-btn" onclick="document.getElementById('overlay').style.display='none'">I Have Joined</button>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdFuq1crwTemBpEcLHZBS4GYKGirAg6fjq5BhdnzvXnBj3Gmg/viewform?embedded=true">Loading…</iframe>
+    </div>
+
+</body>
+</html>
